@@ -381,5 +381,4 @@ and one week earlier. One model per grid, retrained daily on all history since J
 **Limitations.** Grid regions are large, so a few cities' weather is a simplification. The model has no
 solar or cloud-cover input, which matters most in California. EIA sometimes revises recent data.
 
-**Built by** Shawana Zulfiqar, MS Business Analytics, University of Michigan. [Code on GitHub]({REPO_URL}).
 """)
